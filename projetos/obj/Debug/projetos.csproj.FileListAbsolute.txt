@@ -1,0 +1,7 @@
+C:\Users\laura.rlcelestino\Documents\projetos\projetos\bin\Debug\projetos.exe.config
+C:\Users\laura.rlcelestino\Documents\projetos\projetos\bin\Debug\projetos.exe
+C:\Users\laura.rlcelestino\Documents\projetos\projetos\bin\Debug\projetos.pdb
+C:\Users\laura.rlcelestino\Documents\projetos\projetos\obj\Debug\projetos.csproj.AssemblyReference.cache
+C:\Users\laura.rlcelestino\Documents\projetos\projetos\obj\Debug\projetos.csproj.CoreCompileInputs.cache
+C:\Users\laura.rlcelestino\Documents\projetos\projetos\obj\Debug\projetos.exe
+C:\Users\laura.rlcelestino\Documents\projetos\projetos\obj\Debug\projetos.pdb
